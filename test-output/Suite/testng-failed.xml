@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" name="Failed suite [Suite]">
+  <parameter name="baseURL" value="http://newtours.demoaut.com/"/>
+  <parameter name="browserType" value="chrome"/>
+  <listeners>
+    <listener class-name="utils.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="tests.SmokeTestScripts">
+        <methods>
+          <include name="setUp"/>
+          <include name="loginWithInValidCredentials"/>
+          <include name="Setup"/>
+          <include name="tearDown"/>
+          <include name="loginWithValidCredentials"/>
+        </methods>
+      </class> <!-- tests.SmokeTestScripts -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

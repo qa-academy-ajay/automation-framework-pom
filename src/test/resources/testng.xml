@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<listeners>
+		<listener class-name="utils.TestListener" />
+	</listeners>
+	<parameter name="browserType" value="chrome" />
+	<parameter name="baseURL" value="http://newtours.demoaut.com/" />
+	<test thread-count="1" name="Test">
+		<classes>
+			<class name="tests.SmokeTestScripts" />
+			
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->

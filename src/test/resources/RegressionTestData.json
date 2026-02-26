@@ -1,0 +1,10 @@
+{
+	"l1oginWithValidCredentials": {
+		"username": "ajaykr26",
+		"password": "ajay@1526"
+	},
+	"loginWithInValidCredentials": {
+		"username": "ajaykr26455",
+		"password": "ajay@1526578"
+	}
+}
